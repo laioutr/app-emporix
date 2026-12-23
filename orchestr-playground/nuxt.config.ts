@@ -18,7 +18,6 @@ const clean_laioutrrc = {
 export default defineNuxtConfig({
   modules: [
     srcModule,
-    "@pinia/nuxt", // Added to show in devtools
     "@laioutr-core/frontend-core",
     "@laioutr-core/orchestr",
     "@laioutr-core/orchestr-devtools",
